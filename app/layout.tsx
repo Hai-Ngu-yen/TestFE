@@ -33,7 +33,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col">{children}</body>
       <Analytics />
       <SpeedInsights />
-      <GoogleAnalytics gaId="G-XYZ" />
+      <GoogleAnalytics gaId="G-2XPQSRCSKL" />
     </html>
   );
 }
